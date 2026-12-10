@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -112,6 +113,19 @@ export default {
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
     quantity: 'Qty',
+    submitted: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders have been submitted yet.',
+      orderId: 'Order ID',
+      submittedAt: 'Submitted',
+      items: 'Items',
+      totalCost: 'Total Cost',
+      status: 'Status',
+      leadTime: 'Lead Time',
+      expectedDelivery: 'Expected Delivery',
+      days: '{count} days',
+      loadFailed: 'Failed to load submitted orders'
+    },
     table: {
       orderNumber: 'Order Number',
       orderId: 'Order ID',
@@ -189,6 +203,43 @@ export default {
   },
 
   // Filters
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan restocking purchases within a budget',
+    budget: 'Budget',
+    budgetSlider: 'Restocking budget',
+    fullRestockCost: 'Full restock cost',
+    totalCost: 'Total Cost',
+    remainingBudget: 'Remaining Budget',
+    leadTime: 'Expected Lead Time',
+    days: '{count} days',
+    recommendedItems: 'Recommended Items',
+    empty: 'This budget does not cover any restocking items. Increase the budget to see recommendations.',
+    partial: 'Partial',
+    partialHint: 'Quantity only partially covers the shortfall',
+    placeOrder: 'Place Order',
+    submitting: 'Submitting...',
+    orderPlaced: 'Order placed',
+    orderId: 'Order ID',
+    expectedDelivery: 'Expected delivery',
+    viewOrders: 'View orders',
+    submitFailed: 'Failed to place order',
+    loadFailed: 'Failed to load recommendations',
+    table: {
+      sku: 'SKU',
+      name: 'Name',
+      trend: 'Trend',
+      currentStock: 'Current Stock',
+      forecastedDemand: 'Forecasted Demand',
+      shortfall: 'Shortfall',
+      quantity: 'Recommended Qty',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
+    }
+  },
+
   filters: {
     timePeriod: 'Time Period',
     location: 'Location',
